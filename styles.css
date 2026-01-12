@@ -1,7 +1,7 @@
 /* VaultLocker - iOS Style Lock Screen */
 
 .vault-locker-modal {
-	background-color: var(--background-primary);
+	background-color: transparent;
 }
 
 .vault-locker-modal .modal {
@@ -12,6 +12,8 @@
 	margin: 0;
 	padding: 0;
 	border-radius: 0;
+	overflow: hidden;
+	background-color: var(--background-primary);
 }
 
 .vault-locker-modal .modal-container {
@@ -27,9 +29,10 @@
 	flex-direction: column;
 	align-items: center;
 	justify-content: center;
-	min-height: 80vh;
-	padding: 2rem;
-	gap: 3rem;
+	height: 100vh;
+	padding: 1rem;
+	gap: 1rem;
+	overflow: hidden;
 }
 
 .vault-locker-header {
@@ -43,9 +46,10 @@
 }
 
 .vault-locker-header p {
-	font-size: 1.1rem;
-	color: var(--text-muted);
+	font-size: 1.2rem;
+	color: var(--text-on-accent);
 	margin: 0;
+	font-weight: 400;
 }
 
 .vault-locker-dots {
@@ -97,6 +101,13 @@
 	gap: 1rem;
 }
 
+/* 0 单独一行居中 */
+.vault-locker-zero-row {
+	display: flex;
+	justify-content: center;
+	margin-top: 1rem;
+}
+
 .vault-locker-button {
 	width: 80px;
 	height: 80px;
@@ -132,6 +143,32 @@
 	grid-column: 3;
 }
 
+/* 底部按钮行 */
+.vault-locker-action-row {
+	display: flex;
+	justify-content: space-between;
+	width: 300px;
+	margin-top: 1rem;
+	padding: 0 1rem;
+}
+
+.vault-locker-action-button {
+	color: var(--text-on-accent);
+	font-size: 1rem;
+	cursor: pointer;
+	padding: 0.5rem 1rem;
+	transition: opacity 0.2s ease;
+	user-select: none;
+}
+
+.vault-locker-action-button:hover {
+	opacity: 0.7;
+}
+
+.vault-locker-action-button:active {
+	opacity: 0.5;
+}
+
 @keyframes shake {
 	0%, 100% { transform: translateX(0); }
 	10%, 30%, 50%, 70%, 90% { transform: translateX(-8px); }
@@ -140,6 +177,81 @@
 
 .vault-locker-shake {
 	animation: shake 0.5s cubic-bezier(.36,.07,.19,.97) both;
+}
+
+/* 安全问题模态框 */
+.vault-locker-security-question {
+	font-size: 1.2rem;
+	color: var(--text-normal);
+	text-align: center;
+	margin: 2rem 0;
+	padding: 1rem 2rem;
+	background-color: var(--background-secondary);
+	border-radius: 8px;
+	min-height: 3rem;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.vault-locker-input-container {
+	width: 100%;
+	max-width: 400px;
+	margin: 1rem 0;
+}
+
+.vault-locker-input {
+	width: 100%;
+	padding: 0.8rem;
+	font-size: 1rem;
+	border: 2px solid var(--background-modifier-border);
+	border-radius: 8px;
+	background-color: var(--background-primary);
+	color: var(--text-normal);
+	outline: none;
+	transition: border-color 0.2s ease;
+}
+
+.vault-locker-input:focus {
+	border-color: var(--interactive-accent);
+}
+
+.vault-locker-button-container {
+	display: flex;
+	gap: 1rem;
+	justify-content: center;
+	margin-top: 2rem;
+}
+
+.vault-locker-submit-button,
+.vault-locker-cancel-button {
+	padding: 0.8rem 2rem;
+	font-size: 1rem;
+	border-radius: 8px;
+	border: none;
+	cursor: pointer;
+	transition: all 0.2s ease;
+	font-weight: 500;
+}
+
+.vault-locker-submit-button {
+	background-color: var(--interactive-accent);
+	color: var(--text-on-accent);
+}
+
+.vault-locker-submit-button:hover {
+	background-color: var(--interactive-accent-hover);
+	transform: translateY(-2px);
+}
+
+.vault-locker-cancel-button {
+	background-color: var(--background-modifier-border);
+	color: var(--text-normal);
+}
+
+.vault-locker-cancel-button:hover {
+	background-color: var(--background-modifier-hover);
+	transform: translateY(-2px);
 }
 
 /* Ripple effect for buttons */

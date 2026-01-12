@@ -1,7 +1,7 @@
 {
   "id": "vault-locker",
-  "name": "VaultLocker",
-  "version": "1.0.0",
+  "name": "VaultLocker黑曜石护卫师",
+  "version": "1.1.0",
   "minAppVersion": "0.15.0",
   "description": "iOS-style lock screen for Obsidian vault protection. Secure your vault with a 6-digit PIN.",
   "author": "Lyon",
