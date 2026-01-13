@@ -47,7 +47,7 @@
 
 .vault-locker-header p {
 	font-size: 1.2rem;
-	color: var(--text-on-accent);
+	color: var(--text-normal);
 	margin: 0;
 	font-weight: 400;
 }
@@ -153,7 +153,7 @@
 }
 
 .vault-locker-action-button {
-	color: var(--text-on-accent);
+	color: var(--text-normal);
 	font-size: 1rem;
 	cursor: pointer;
 	padding: 0.5rem 1rem;
